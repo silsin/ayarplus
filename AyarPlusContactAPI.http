@@ -1,0 +1,6 @@
+@AyarPlusContactAPI_HostAddress = http://localhost:5054
+
+GET {{AyarPlusContactAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

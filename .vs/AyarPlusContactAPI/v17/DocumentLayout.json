@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ayarplus\\AyarPlusContactAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\ayarpluscontactapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:ayarpluscontactapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\models\\dtos\\contactresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:models\\dtos\\contactresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\models\\dtos\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:models\\dtos\\paginatedresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\ayarpluscontactapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:ayarpluscontactapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|d:\\ayarplus\\ayarpluscontactapi\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6D2C7743-AC54-47B2-8FE0-F4BF44D852DC}|AyarPlusContactAPI.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AyarPlusContactAPI",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\AyarPlusContactAPI.csproj",
+              "RelativeDocumentMoniker": "AyarPlusContactAPI.csproj",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\AyarPlusContactAPI.csproj",
+              "RelativeToolTip": "AyarPlusContactAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T05:54:36.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:53:28.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactResponseDto.cs",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\Models\\DTOs\\ContactResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ContactResponseDto.cs",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\Models\\DTOs\\ContactResponseDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\ContactResponseDto.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAASwCQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:53:25.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaginatedResponseDto.cs",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\Models\\DTOs\\PaginatedResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\PaginatedResponseDto.cs",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\Models\\DTOs\\PaginatedResponseDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\PaginatedResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:52:44.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AyarPlusContactAPI.csproj",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\AyarPlusContactAPI.csproj",
+              "RelativeDocumentMoniker": "AyarPlusContactAPI.csproj",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\AyarPlusContactAPI.csproj",
+              "RelativeToolTip": "AyarPlusContactAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T05:52:01.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:51:15.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\ayarplus\\AyarPlusContactAPI\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\ayarplus\\AyarPlusContactAPI\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-29T05:48:57.109Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

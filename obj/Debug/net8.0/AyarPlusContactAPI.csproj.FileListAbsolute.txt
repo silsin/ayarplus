@@ -1,0 +1,7 @@
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.csproj.AssemblyReference.cache
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.AssemblyInfoInputs.cache
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.AssemblyInfo.cs
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.csproj.CoreCompileInputs.cache
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\ayarplus\AyarPlusContactAPI\obj\Debug\net8.0\AyarPlusContactAPI.MvcApplicationPartsAssemblyInfo.cache
